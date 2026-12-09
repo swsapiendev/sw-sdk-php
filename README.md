@@ -1907,6 +1907,9 @@ Este método recibe los siguientes parámetros:
 * Usuario y contraseña ó token
 * XML con datos requeridos para la aceptación/rechazo de la cancelación
 
+> [!IMPORTANT]
+> Dentro del atributo `RfcPacEnviaSolicitud` debe contener el valor `ICA050422AA6` en ambiente productivo, para ambiente de pruebas `SPR190613I52`.
+
 **Ejemplo de XML**
 
 ```xml
@@ -2114,6 +2117,10 @@ Documentos relacionados con XML
 Está modalidad recibe como parámetro el XML para consulta de documentos relacionados.
 
 XML a enviar
+
+> [!IMPORTANT]
+> Dentro del atributo `RfcPacEnviaSolicitud` debe contener el valor `ICA050422AA6` en ambiente productivo, para ambiente de pruebas `SPR190613I52`.
+
 ```xml
 <PeticionConsultaRelacionados RfcPacEnviaSolicitud="SPR190613I52" RfcReceptor="LAN7008173R5" Uuid="52C02B64-D12E-4163-B581-BF749238896D" xmlns="http://cancelacfd.sat.gob.mx" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
