@@ -1,5 +1,5 @@
 <SolicitudAceptacionRechazo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xmlns:xsd="http://www.w3.org/2001/XMLSchema" Fecha="2023-11-13T17:00:44" RfcPacEnviaSolicitud="LSO1306189R5" RfcReceptor="EKU9003173C9"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema" Fecha="2023-11-13T17:00:44" RfcPacEnviaSolicitud="SPR190613I52" RfcReceptor="EKU9003173C9"
     xmlns="http://cancelacfd.sat.gob.mx">
     <Folios>
         <UUID>dcbddeb9-a208-42be-ae5b-0390a929fe48</UUID>
