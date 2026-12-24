@@ -6,8 +6,24 @@ use PHPUnit\Framework\TestCase;
 use SWServices\Storage\StorageService as StorageService;
 use Exception;
 
+require_once __DIR__ . '/Utilities.php';
+
 final class StorageTest extends TestCase
 {
+    /**
+     * Comprobante de la cuenta de pruebas con PDF y acuse de cancelacion. Se mantiene fijo porque
+     * ambos se generan de forma asincrona y pueden tardar varios minutos en aparecer en Storage.
+     */
+    private const UUID_PDF_Y_ACUSE = 'c334dbf0-652a-459c-9ece-f03db945c31d';
+
+    /** UUID de un comprobante timbrado en pruebas, compartido por las pruebas de exito. */
+    private static $uuid;
+
+    public static function setUpBeforeClass(): void
+    {
+        self::$uuid = Utilities::stamped();
+    }
+
     public function testGetAllDataToken_Success()
     {
         $params = array(
@@ -18,7 +34,7 @@ final class StorageTest extends TestCase
         );
         try {
             $resend = StorageService::Set($params);
-            $result = $resend::getXml("08b5ed92-9a4f-4423-b284-36324a8aee61");
+            $result = $resend::getXml(self::$uuid);
             $resultSpect = "success";
             $this->assertEquals($resultSpect, $result::getStatus());
         } catch (\PHPUnit\Framework\AssertionFailedError $e) {
@@ -38,7 +54,7 @@ final class StorageTest extends TestCase
         );
         try {
             $resend = StorageService::Set($params);
-            $result = $resend::getXml("08b5ed92-9a4f-4423-b284-36324a8aee61");
+            $result = $resend::getXml(self::$uuid);
             $resultSpect = "success";
             $this->assertEquals($resultSpect, $result::getStatus());
         } catch (\PHPUnit\Framework\AssertionFailedError $e) {
@@ -55,7 +71,7 @@ final class StorageTest extends TestCase
         );
         try {
             $resend = StorageService::Set($params);
-            $result = $resend::getXml("08b5ed92-9a4f-4423-b284-36324a8aee61");
+            $result = $resend::getXml(self::$uuid);
             $resultSpect = "success";
             $this->assertNotEmpty($result::getXml(), "url xml vacío");
             $this->assertEquals($resultSpect, $result::getStatus());
@@ -73,7 +89,7 @@ final class StorageTest extends TestCase
         );
         try {
             $resend = StorageService::Set($params);
-            $result = $resend::getXml("08b5ed92-9a4f-4423-b284-36324a8aee61");
+            $result = $resend::getXml(self::UUID_PDF_Y_ACUSE);
             $resultSpect = "success";
             $this->assertNotEmpty($result::getPdf(), "UUID inválido o no pertenece a la cuenta.");
             $this->assertEquals($resultSpect, $result::getStatus());
@@ -93,7 +109,7 @@ final class StorageTest extends TestCase
         );
         try {
             $resend = StorageService::Set($params);
-            $result = $resend::getXml("a281e1b4-c050-4048-a503-64d3b5ff31b6");
+            $result = $resend::getXml(self::UUID_PDF_Y_ACUSE);
             $resultSpect = "success";
             $this->assertNotEmpty($result::getUrlCancelacion(), "UUID inválido o no pertenece a la cuenta.");
             $this->assertEquals($resultSpect, $result::getStatus());
