@@ -6,8 +6,18 @@ use PHPUnit\Framework\TestCase;
 use SWServices\Resend\ResendService as ResendService;
 use Exception;
 
+require_once __DIR__ . '/Utilities.php';
+
 final class ResendTest extends TestCase
 {
+    /** UUID de un comprobante timbrado en pruebas, compartido por las pruebas de exito. */
+    private static $uuid;
+
+    public static function setUpBeforeClass(): void
+    {
+        self::$uuid = Utilities::stamped();
+    }
+
     public function testResend_Success()
     {
         try {
@@ -19,7 +29,7 @@ final class ResendTest extends TestCase
                 "pruebas_ut@sw.com.mx"
             );
             $resend = ResendService::Set($params);
-            $result = $resend::ResendEmail("e560ab08-f093-4e5e-a59d-4e5e6d24d06b", $emails);
+            $result = $resend::ResendEmail(self::$uuid, $emails);
             $this->assertEquals("success", $result->status, "El status fue " . $result->status);
             $this->assertNotEmpty($result->message, "Message viene vacio.");
             $this->assertNotEmpty($result->messageDetail, "MessageDetail viene vacio.");
@@ -44,7 +54,7 @@ final class ResendTest extends TestCase
                 "pruebas_ut@sw.com.mx"
             );
             $resend = ResendService::Set($params);
-            $result = $resend::ResendEmail("e560ab08-f093-4e5e-a59d-4e5e6d24d06b", $emails);
+            $result = $resend::ResendEmail(self::$uuid, $emails);
             $this->assertEquals("success", $result->status, "El status fue " . $result->status);
             $this->assertNotEmpty($result->message, "Message viene vacio.");
             $this->assertNotEmpty($result->messageDetail, "MessageDetail viene vacio.");
@@ -72,7 +82,7 @@ final class ResendTest extends TestCase
                 "test@mail.com"
             );
             $resend = ResendService::Set($params);
-            $result = $resend::ResendEmail("e560ab08-f093-4e5e-a59d-4e5e6d24d06b", $emails);
+            $result = $resend::ResendEmail(self::$uuid, $emails);
             $this->assertEquals("success", $result->status, "El status fue " . $result->status);
             $this->assertNotEmpty($result->message, "Message viene vacio.");
             $this->assertNotEmpty($result->messageDetail, "MessageDetail viene vacio.");

@@ -5,12 +5,22 @@
     use SWServices\AcceptReject\AcceptRejectService as AcceptRejectService;
     use Exception;
 
+    require_once __DIR__ . '/Utilities.php';
+
     final class AcceptRejectTests extends TestCase{
+        /** UUID de un comprobante timbrado en pruebas. El XML de aceptacion/rechazo (ByXML) se mantiene fijo. */
+        private static $uuid;
+
+        public static function setUpBeforeClass(): void
+        {
+            self::$uuid = Utilities::stamped();
+        }
+
         /* -------------------------- Aceptación/Rechazo UUID -------------------------------------------- */
         public function testAcceptRejectServiceByUUID_auth(){
             $resultSpect = "success";
             $rfc = "EKU9003173C9";
-            $uuid = "dcbddeb9-a208-42be-ae5b-0390a929fe48";
+            $uuid = self::$uuid;
             $action = "Aceptacion";
             $params = array(
 			    "url"=>"https://services.test.sw.com.mx",
@@ -27,7 +37,7 @@
         public function testAcceptRejectServiceByUUID_success(){
             $resultSpect = "success";
             $rfc = "EKU9003173C9";
-            $uuid = "dcbddeb9-a208-42be-ae5b-0390a929fe48";
+            $uuid = self::$uuid;
             $action = "Aceptacion";
             $params = array(
                 'url'=> 'https://services.test.sw.com.mx',
@@ -45,7 +55,7 @@
             $message = "CACFDI33 - Error no controlado";
             $messageDetail = "No se encontró el CSD correspondiente al RFC EKU9003173C .";
             $rfc = "EKU9003173C";
-            $uuid = "dcbddeb9-a208-42be-ae5b-0390a929fe48";
+            $uuid = self::$uuid;
             $action = "Aceptacion";
             $params = array(
                 'url'=> 'https://services.test.sw.com.mx',
@@ -62,7 +72,7 @@
             $resultSpect = "success";
             $rfc = "EKU9003173C9";
             $list = [
-                ['uuid' => 'dcbddeb9-a208-42be-ae5b-0390a929fe48', 'action' => 'Aceptacion']
+                ['uuid' => self::$uuid, 'action' => 'Aceptacion']
             ];
             $cerB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.cer'));
 		    $keyB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.key'));
@@ -82,7 +92,7 @@
             $resultSpect = "success";
             $rfc = "EKU9003173C9";
             $list = [
-                ['uuid' => 'dcbddeb9-a208-42be-ae5b-0390a929fe48', 'action' => 'Aceptacion']
+                ['uuid' => self::$uuid, 'action' => 'Aceptacion']
             ];
             $cerB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.cer'));
 		    $keyB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.key'));
@@ -103,7 +113,7 @@
             $messageDetail = "El Rfc proporcionado es inválido. Favor de verificar.";
             $rfc = "EKU9003173C";
             $list = [
-                ['uuid' => 'dcbddeb9-a208-42be-ae5b-0390a929fe48', 'action' => 'Aceptacion']
+                ['uuid' => self::$uuid, 'action' => 'Aceptacion']
             ];
             $cerB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.cer'));
 		    $keyB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.key'));
@@ -123,7 +133,7 @@
             $resultSpect = "success";
             $rfc = "EKU9003173C9";
             $list = [
-                ['uuid' => 'dcbddeb9-a208-42be-ae5b-0390a929fe48', 'action' => 'Aceptacion']
+                ['uuid' => self::$uuid, 'action' => 'Aceptacion']
             ];
             $pfxB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.pfx'));
             $passwordPfx = "12345678a";
@@ -142,7 +152,7 @@
             $resultSpect = "success";
             $rfc = "EKU9003173C9";
             $list = [
-                ['uuid' => 'dcbddeb9-a208-42be-ae5b-0390a929fe48', 'action' => 'Aceptacion']
+                ['uuid' => self::$uuid, 'action' => 'Aceptacion']
             ];
             $pfxB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.pfx'));
             $passwordPfx = "12345678a";
@@ -163,7 +173,7 @@
             $messageDetail = "El Rfc proporcionado es inválido. Favor de verificar.";
             $rfc = "EKU9003173C";
             $list = [
-                ['uuid' => 'dcbddeb9-a208-42be-ae5b-0390a929fe48', 'action' => 'Aceptacion']
+                ['uuid' => self::$uuid, 'action' => 'Aceptacion']
             ];
             $pfxB64 = base64_encode(file_get_contents(__DIR__ . '/Resources/cert_pruebas/EKU9003173C9.pfx'));
             $passwordPfx = "swpass";
