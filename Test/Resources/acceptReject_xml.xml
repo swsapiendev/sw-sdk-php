@@ -1,31 +1,29 @@
-<SolicitudAceptacionRechazo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xmlns:xsd="http://www.w3.org/2001/XMLSchema" Fecha="2023-11-13T17:00:44" RfcPacEnviaSolicitud="SPR190613I52" RfcReceptor="EKU9003173C9"
-    xmlns="http://cancelacfd.sat.gob.mx">
-    <Folios>
-        <UUID>dcbddeb9-a208-42be-ae5b-0390a929fe48</UUID>
-        <Respuesta>Aceptacion</Respuesta>
-    </Folios>
-    <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
-        <SignedInfo>
-            <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
-            <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" />
-            <Reference URI="">
-                <Transforms>
-                    <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
-                </Transforms>
-                <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
-                <DigestValue>jMSiI7taWgjRDm0zzJF2hmayhWZcEAPQRwXkDhzsXAw=</DigestValue>
-            </Reference>
-        </SignedInfo>
-        <SignatureValue>sRpjcm/c/Prxdp7+JsatvgmwCDl7YwYXMpOdU9Oh3CCzUPyYEM0wwEzQApFnRrr4/DDuYTF/ajaQ2fL9hjhYqm21eR+1W5AWQHCLJ7Pc6BnqCIj/xIGhRoHGMZNnb9ZvT7kEt0P2clG4T5u4rGfL3p31mQaJLxKPYm/BR2zhzQuE33lyv3AnQA8LbpqDoMi/ZW2SSjRgFNhs1JUI6EQQmwLRZ7KU+LjhKDGFBgFJ9RQZgJOXSyRoTToJHLktlcvzvS45HLUJDus5g8B/4mOGy9tafPGtddrzi9BV/XbadFdAF5LXFq6ng7jX3EavBX1/B9u4SIJzEE9YD8pqqcD6Xw==</SignatureValue>
-        <KeyInfo>
-            <X509Data>
-                <X509IssuerSerial>
-                    <X509IssuerName>OID.1.2.840.113549.1.9.2=responsable: ACDMA-SAT, OID.2.5.4.45=2.5.4.45, L=COYOACAN, S=CIUDAD DE MEXICO, C=MX, PostalCode=06370, STREET=3ra cerrada de caliz, E=oscar.martinez@sat.gob.mx, OU=SAT-IES Authority, O=SERVICIO DE ADMINISTRACION TRIBUTARIA, CN=AC UAT</X509IssuerName>
-                    <X509SerialNumber>292233162870206001759766198462772978647764840758</X509SerialNumber>
-                </X509IssuerSerial>
-                <X509Certificate>MIIFsDCCA5igAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5MSgwJgYJKoZIhvcNAQkBFhlvc2Nhci5tYXJ0aW5lekBzYXQuZ29iLm14MR0wGwYDVQQJDBQzcmEgY2VycmFkYSBkZSBjYWxpejEOMAwGA1UEEQwFMDYzNzAxCzAJBgNVBAYTAk1YMRkwFwYDVQQIDBBDSVVEQUQgREUgTUVYSUNPMREwDwYDVQQHDAhDT1lPQUNBTjERMA8GA1UELRMIMi41LjQuNDUxJTAjBgkqhkiG9w0BCQITFnJlc3BvbnNhYmxlOiBBQ0RNQS1TQVQwHhcNMjMwNTE4MTE0MzUxWhcNMjcwNTE4MTE0MzUxWjCB1zEnMCUGA1UEAxMeRVNDVUVMQSBLRU1QRVIgVVJHQVRFIFNBIERFIENWMScwJQYDVQQpEx5FU0NVRUxBIEtFTVBFUiBVUkdBVEUgU0EgREUgQ1YxJzAlBgNVBAoTHkVTQ1VFTEEgS0VNUEVSIFVSR0FURSBTQSBERSBDVjElMCMGA1UELRMcRUtVOTAwMzE3M0M5IC8gVkFEQTgwMDkyN0RKMzEeMBwGA1UEBRMVIC8gVkFEQTgwMDkyN0hTUlNSTDA1MRMwEQYDVQQLEwpTdWN1cnNhbCAxMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtmecO6n2GS0zL025gbHGQVxznPDICoXzR2uUngz4DqxVUC/w9cE6FxSiXm2ap8Gcjg7wmcZfm85EBaxCx/0J2u5CqnhzIoGCdhBPuhWQnIh5TLgj/X6uNquwZkKChbNe9aeFirU/JbyN7Egia9oKH9KZUsodiM/pWAH00PCtoKJ9OBcSHMq8Rqa3KKoBcfkg1ZrgueffwRLws9yOcRWLb02sDOPzGIm/jEFicVYt2Hw1qdRE5xmTZ7AGG0UHs+unkGjpCVeJ+BEBn0JPLWVvDKHZAQMj6s5Bku35+d/MyATkpOPsGT/VTnsouxekDfikJD1f7A1ZpJbqDpkJnss3vQIDAQABox0wGzAMBgNVHRMBAf8EAjAAMAsGA1UdDwQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAgEAFaUgj5PqgvJigNMgtrdXZnbPfVBbukAbW4OGnUhNrA7SRAAfv2BSGk16PI0nBOr7qF2mItmBnjgEwk+DTv8Zr7w5qp7vleC6dIsZFNJoa6ZndrE/f7KO1CYruLXr5gwEkIyGfJ9NwyIagvHHMszzyHiSZIA850fWtbqtythpAliJ2jF35M5pNS+YTkRB+T6L/c6m00ymN3q9lT1rB03YywxrLreRSFZOSrbwWfg34EJbHfbFXpCSVYdJRfiVdvHnewN0r5fUlPtR9stQHyuqewzdkyb5jTTw02D2cUfL57vlPStBj7SEi3uOWvLrsiDnnCIxRMYJ2UA2ktDKHk+zWnsDmaeleSzonv2CHW42yXYPCvWi88oE1DJNYLNkIjua7MxAnkNZbScNw01A6zbLsZ3y8G6eEYnxSTRfwjd8EP4kdiHNJftm7Z4iRU7HOVh79/lRWB+gd171s3d/mI9kte3MRy6V8MMEMCAnMboGpaooYwgAmwclI2XZCczNWXfhaWe0ZS5PmytD/GDpXzkX0oEgY9K/uYo5V77NdZbGAjmyi8cE2B2ogvyaN2XfIInrZPgEffJ4AB7kFA2mwesdLOCh0BLD9itmCve3A1FGR4+stO2ANUoiI3w3Tv2yQSg4bjeDlJ08lXaaFCLW2peEXMXjQUk7fmpb5MNuOUTW6BE=</X509Certificate>
-            </X509Data>
-        </KeyInfo>
-    </Signature>
+<SolicitudAceptacionRechazo xmlns="http://cancelacfd.sat.gob.mx" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Fecha="2026-12-23T00:10:00" RfcPacEnviaSolicitud="SPR190613I52" RfcReceptor="URE180429TM6">
+<Folios>
+<UUID>c334dbf0-652a-459c-9ece-f03db945c31d</UUID>
+<Respuesta>Aceptacion</Respuesta>
+</Folios>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference URI="">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+<DigestValue>84AevekGHsqAXAJ+Y295h3U2Xsk=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>LVKGtnoWv4Wjdc1jsL5ZzRJMFEbIYc3X3y9MZDX55hdUrj+kahZyDzJIa1MLLMDomMlqI8IP7+baPFNYnvNZxhIVuqKhpRlE+9KTgSxYOfmyuAoDrkWNQvRwgwTJIQAv7ccsfShbxutJ0MusbNxguF97Gyr75jhSieMeLSn+l+esqdvj7rNNlOObJ3MqXDydVBB1kh2Khl3IVbZZnMXNeJKsNTnbg6biiBGCEe5s49tyIIsCR5mq7m7lgpZUdK4RK089mwGTUAyU4TU1oiJ8M75pomb/g3Xz6LQu/hPCmgIK47Yx5DNrJZzQf5IVJImNpMJIgDNNEviATBA3UK7eZA==</SignatureValue>
+<KeyInfo>
+<X509Data>
+<X509Certificate>MIIFyDCCA7CgAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0NDEwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5MSgwJgYJKoZIhvcNAQkBFhlvc2Nhci5tYXJ0aW5lekBzYXQuZ29iLm14MR0wGwYDVQQJDBQzcmEgY2VycmFkYSBkZSBjYWxpejEOMAwGA1UEEQwFMDYzNzAxCzAJBgNVBAYTAk1YMRkwFwYDVQQIDBBDSVVEQUQgREUgTUVYSUNPMREwDwYDVQQHDAhDT1lPQUNBTjERMA8GA1UELRMIMi41LjQuNDUxJTAjBgkqhkiG9w0BCQITFnJlc3BvbnNhYmxlOiBBQ0RNQS1TQVQwHhcNMjMwNTE4MTI1NzQzWhcNMjcwNTE4MTI1NzQzWjCB7zEvMC0GA1UEAxQmVU5JVkVSU0lEQUQgUk9CT1RJQ0EgRVNQQdFPTEEgU0EgREUgQ1YxLzAtBgNVBCkUJlVOSVZFUlNJREFEIFJPQk9USUNBIEVTUEHRT0xBIFNBIERFIENWMS8wLQYDVQQKFCZVTklWRVJTSURBRCBST0JPVElDQSBFU1BB0U9MQSBTQSBERSBDVjElMCMGA1UELRMcVVJFMTgwNDI5VE02IC8gVkFEQTgwMDkyN0RKMzEeMBwGA1UEBRMVIC8gVkFEQTgwMDkyN0hTUlNSTDA1MRMwEQYDVQQLEwpTdWN1cnNhbCAxMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjQ7j8ydOmwFYkO0BDw8vZ0yp67AuVN3+jvj7zoOPZLNfaNtEIqtF6DF33LO64aVoPY5d/Qv5gUbJwZwx6lOEuhRyIDx6wGd5fiUhZHFrJ+/mYvZN5GzkJ7q/Qx0WcLpqZuadsgb1DXVN+5OhmVNkSGIz5mywR2fEZfwAh0xOyhFi/oDuMrA9lVSzsYr9yt4ZJ/3UHu8RG7mulru+x0OOm5zQ/ADAUDELZZ84Vk3gUt02f+8mA0YmaBLC6WdTLZcH2vqQoaAwowuG+w68aE8mUvw57PZM+OqhA/KCax4/x6hESUkqUpl8jHnC76nqUgRheByQuG1DSYI494HtoG2nZQIDAQABox0wGzAMBgNVHRMBAf8EAjAAMAsGA1UdDwQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAgEAZ1sl1ByaxikPo61zpBiZjp5sGYZCE3zFNNcwODsbDndl2Z1ySyDip1byAPWEQQYMrDcD/4HXkgHSPVFr3AGlsedBCwJFbIsmIVTOj9BRs5AmZ3cdlclhDZaNf7ImKV0TyUS5MDXc5yzACBKkc2shwhrKP6OXuDzM3I8ltIFhbibzVfDETL47j3j5qjFTbjAs5I6TWMYZMX17QzJf7gprczteZPBfmXrfsQOywasyrgnossacTydg8aV+1PCqaNdJeJHrpsroOe51dEkkOBvEEQGrNlJxAFUxZGepEctwBn/2heIo83EC7vy5V5rbpaYTNqzxYj9kt6ZhMblshJHdYuvVwM5Sq21KtQVxgeC8Km34nA0JIAxuPLWZU4ae1qncMeeZX+n+WKdrUY9BaAmcpZR5zA5H6pudh6TS6dtIPg/OXWtFVSOaNpowiaHgkdiB7i1Jqy6tmM1uNjhdt0uz9z4Tck9i0x+LhfuEnom3iAZMKq9/gZTq78gnd/Iowp09L119hNblUaI0ft4pnOsQQnQcNTOSFDxidTbdUzTgdofnbULZ4mjs5bUcTe2yUdXR304tbsaIj5irgzq7eTmPyAxaf04gCwAXTRACXySDiAGydwALVsYh59KQ8AITMLjSwfgkfP9jvNC9iqT5DcfiksxzMQ8/rE49AUlmxtNO9Wk=</X509Certificate>
+<X509IssuerSerial>
+<X509IssuerName>CN=AC UAT, O=SERVICIO DE ADMINISTRACION TRIBUTARIA, OU=SAT-IES Authority, E=oscar.martinez@sat.gob.mx, STREET=3ra cerrada de caliz, PostalCode=06370, C=MX, ST=CIUDAD DE MEXICO, L=COYOACAN, OID.2.5.4.45=2.5.4.45, OID.1.2.840.113549.1.9.2=responsable: ACDMA-SAT</X509IssuerName>
+<X509SerialNumber>3330303031303030303030353030303033343431</X509SerialNumber>
+</X509IssuerSerial>
+</X509Data>
+</KeyInfo>
+</Signature>
 </SolicitudAceptacionRechazo>
